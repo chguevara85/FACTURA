@@ -1,0 +1,8 @@
+=== FACTURA ===
+Cliente: Juan carlos
+DNI: 45113132
+Fecha: 2025-09-14 22:22:51
+
+Smartphone - $1200.00 x 2 = $2400.00
+
+TOTAL: $2400.00
